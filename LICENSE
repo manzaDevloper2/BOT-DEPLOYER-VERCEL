@@ -1,0 +1,214 @@
+================================================================
+ MΛNZΛ_DΞV PROPRIETARY LICENSE  ·  v1.0
+ Copyright (c) 2026 MΛNZΛ_DΞV (M4NZ4DEV). All Rights Reserved.
+ Hak Cipta (c) 2026 MΛNZΛ_DΞV (M4NZ4DEV). Seluruh Hak Dilindungi.
+================================================================
+
+Author / Pemegang Hak Cipta : MΛNZΛ_DΞV
+GitHub                      : https://github.com/manzaDevloper2
+Contact / Kontak            : https://manzabioku.vercel.app
+
+----------------------------------------------------------------
+[EN] ENGLISH
+----------------------------------------------------------------
+
+1. OWNERSHIP
+   This software, including its source code, scripts, assets,
+   documentation, design, naming, and branding (the "Software"),
+   is the exclusive intellectual property of MΛNZΛ_DΞV (the
+   "Author"). No ownership rights are transferred to you by
+   access, download, fork, or use of the Software.
+
+2. NO LICENSE BY DEFAULT
+   No license is granted except as expressly stated in Section 3.
+   Anything not expressly permitted is prohibited.
+
+3. LIMITED PERMISSION
+   The Author grants you a revocable, non-exclusive,
+   non-transferable, non-sublicensable permission to:
+   (a) view the source code in this repository;
+   (b) run the Software for your own personal, non-commercial use;
+   (c) fork the repository on GitHub solely as permitted by the
+       GitHub Terms of Service, without altering this license.
+
+4. PROHIBITED ACTIONS
+   Without prior written permission from the Author, you MAY NOT:
+   (a) copy, reproduce, or redistribute the Software or any part
+       of it, in source or binary form;
+   (b) modify, adapt, translate, or create derivative works;
+   (c) sell, resell, rent, lease, sublicense, or otherwise
+       commercialize the Software, or offer it as a paid service,
+       bot rental, or hosted product;
+   (d) remove, alter, or obscure copyright notices, author names,
+       credits, watermarks, or this license;
+   (e) rebrand, rename, or claim the Software, or any part of it,
+       as your own work;
+   (f) reverse engineer, decompile, or circumvent any protection,
+       access control, or usage limit of the Software;
+   (g) upload the Software, or any part of it, to other
+       repositories, marketplaces, file-sharing sites, or
+       channels (including Telegram, WhatsApp, and Discord);
+   (h) use the Software, its code, or its output to train, fine-
+       tune, or build competing products or datasets;
+   (i) use the Software for any unlawful purpose, including
+       fraud, spam, abuse of third-party services, or violation
+       of any platform's terms of service.
+
+5. CREDIT
+   Any permitted use, mention, or showcase of the Software must
+   include clear credit: "Made by MΛNZΛ_DΞV".
+
+6. THIRD-PARTY COMPONENTS
+   This license applies only to the Author's original work.
+   Third-party libraries and dependencies (for example
+   node-telegram-bot-api, axios, adm-zip, form-data, Baileys)
+   remain under their own respective licenses, which are not
+   changed by this document.
+
+7. SECRETS AND CREDENTIALS
+   You are solely responsible for protecting your own tokens, API
+   keys, and credentials. The Author is not liable for leaked or
+   misused secrets.
+
+8. TERMINATION
+   Any breach of this license terminates your permissions
+   immediately and automatically, without notice. You must then
+   stop using the Software and delete all copies in your
+   possession.
+
+9. REMEDIES AND ENFORCEMENT
+   The Author reserves the right to pursue all available legal
+   remedies for violations, including takedown requests (such as
+   DMCA notices and GitHub / platform reports), injunctive relief,
+   and claims for damages and legal costs, to the fullest extent
+   permitted by law.
+
+10. NO WARRANTY
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+    KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS
+    FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT
+    SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+    LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE
+    SOFTWARE, INCLUDING ACCOUNT BANS, DATA LOSS, OR SERVICE
+    SUSPENSION ON ANY THIRD-PARTY PLATFORM.
+
+11. GOVERNING LAW
+    This license is governed by the laws of the Republic of
+    Indonesia, including Law No. 28 of 2014 on Copyright, and
+    applicable international copyright treaties.
+
+12. COMMERCIAL AND SPECIAL LICENSING
+    For commercial use, redistribution, or any permission beyond
+    Section 3, contact the Author through the link above.
+    Permission is valid only if given in writing.
+
+----------------------------------------------------------------
+[ID] BAHASA INDONESIA
+----------------------------------------------------------------
+
+1. KEPEMILIKAN
+   Perangkat lunak ini, termasuk kode sumber, skrip, aset,
+   dokumentasi, desain, penamaan, dan branding ("Perangkat
+   Lunak"), adalah kekayaan intelektual eksklusif MΛNZΛ_DΞV
+   ("Pencipta"). Mengakses, mengunduh, melakukan fork, atau
+   menggunakan Perangkat Lunak tidak memindahkan hak milik apa
+   pun kepada kamu.
+
+2. TIDAK ADA LISENSI SECARA BAWAAN
+   Tidak ada lisensi yang diberikan selain yang disebut tegas di
+   Pasal 3. Segala sesuatu yang tidak diizinkan secara tegas
+   adalah dilarang.
+
+3. IZIN TERBATAS
+   Pencipta memberi kamu izin yang dapat dicabut, tidak
+   eksklusif, tidak dapat dipindahtangankan, dan tidak dapat
+   disublisensikan untuk:
+   (a) melihat kode sumber di repositori ini;
+   (b) menjalankan Perangkat Lunak untuk keperluan pribadi dan
+       non-komersial milik kamu sendiri;
+   (c) melakukan fork di GitHub, hanya sebatas yang diizinkan
+       Ketentuan Layanan GitHub, tanpa mengubah lisensi ini.
+
+4. TINDAKAN YANG DILARANG
+   Tanpa izin tertulis dari Pencipta, kamu DILARANG:
+   (a) menyalin, memperbanyak, atau mendistribusikan ulang
+       Perangkat Lunak atau bagian apa pun darinya, dalam bentuk
+       kode sumber maupun biner;
+   (b) memodifikasi, mengadaptasi, menerjemahkan, atau membuat
+       karya turunan;
+   (c) menjual, menjual kembali, menyewakan, menyublisensikan,
+       atau mengkomersialkan Perangkat Lunak dengan cara apa pun,
+       termasuk menawarkannya sebagai layanan berbayar, sewa bot,
+       atau produk hosting;
+   (d) menghapus, mengubah, atau menyamarkan hak cipta, nama
+       pencipta, kredit, watermark, atau lisensi ini;
+   (e) mengganti nama/branding atau mengklaim Perangkat Lunak,
+       sebagian maupun seluruhnya, sebagai karya sendiri;
+   (f) melakukan reverse engineering, dekompilasi, atau
+       menembus perlindungan, kontrol akses, atau batasan
+       penggunaan Perangkat Lunak;
+   (g) mengunggah Perangkat Lunak atau bagiannya ke repositori
+       lain, marketplace, situs berbagi file, atau kanal lain
+       (termasuk Telegram, WhatsApp, dan Discord);
+   (h) menggunakan Perangkat Lunak, kodenya, atau hasilnya untuk
+       melatih, menyempurnakan, atau membangun produk maupun
+       dataset pesaing;
+   (i) menggunakan Perangkat Lunak untuk tujuan melanggar hukum,
+       termasuk penipuan, spam, penyalahgunaan layanan pihak
+       ketiga, atau pelanggaran ketentuan layanan platform mana
+       pun.
+
+5. KREDIT
+   Setiap penggunaan, penyebutan, atau pameran Perangkat Lunak
+   yang diizinkan wajib mencantumkan kredit yang jelas:
+   "Made by MΛNZΛ_DΞV".
+
+6. KOMPONEN PIHAK KETIGA
+   Lisensi ini hanya berlaku untuk karya asli Pencipta. Library
+   dan dependensi pihak ketiga (misalnya node-telegram-bot-api,
+   axios, adm-zip, form-data, Baileys) tetap tunduk pada lisensi
+   masing-masing dan tidak diubah oleh dokumen ini.
+
+7. RAHASIA DAN KREDENSIAL
+   Kamu bertanggung jawab penuh menjaga token, API key, dan
+   kredensial milikmu sendiri. Pencipta tidak bertanggung jawab
+   atas rahasia yang bocor atau disalahgunakan.
+
+8. PENCABUTAN
+   Setiap pelanggaran atas lisensi ini mencabut seluruh izin kamu
+   secara otomatis dan seketika, tanpa pemberitahuan. Kamu wajib
+   berhenti menggunakan Perangkat Lunak dan menghapus semua salinan
+   yang kamu miliki.
+
+9. UPAYA HUKUM DAN PENEGAKAN
+   Pencipta berhak menempuh seluruh upaya hukum atas pelanggaran,
+   termasuk permintaan takedown (seperti laporan DMCA dan laporan
+   ke GitHub / platform terkait), perintah penghentian, serta
+   tuntutan ganti rugi dan biaya hukum, sejauh diizinkan hukum.
+
+10. TANPA JAMINAN
+    PERANGKAT LUNAK DISEDIAKAN "APA ADANYA", TANPA JAMINAN
+    APA PUN, TERSURAT MAUPUN TERSIRAT. PENCIPTA TIDAK BERTANGGUNG
+    JAWAB ATAS KLAIM, KERUGIAN, ATAU TANGGUNG JAWAB LAIN YANG
+    TIMBUL DARI PENGGUNAAN ATAU KETIDAKMAMPUAN MENGGUNAKAN
+    PERANGKAT LUNAK, TERMASUK AKUN DIBLOKIR, KEHILANGAN DATA,
+    ATAU PENANGGUHAN LAYANAN DI PLATFORM PIHAK KETIGA.
+
+11. HUKUM YANG BERLAKU
+    Lisensi ini tunduk pada hukum Republik Indonesia, termasuk
+    Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta, serta
+    perjanjian hak cipta internasional yang berlaku.
+
+12. LISENSI KOMERSIAL DAN KHUSUS
+    Untuk penggunaan komersial, distribusi ulang, atau izin di
+    luar Pasal 3, hubungi Pencipta lewat tautan di atas. Izin
+    hanya sah jika diberikan secara tertulis.
+
+----------------------------------------------------------------
+If the English and Indonesian versions conflict, the Indonesian
+version prevails.
+Jika versi Inggris dan Indonesia bertentangan, versi Indonesia
+yang berlaku.
+
+(c) 2026 MΛNZΛ_DΞV · All Rights Reserved · Made by MΛNZΛ_DΞV
+================================================================
