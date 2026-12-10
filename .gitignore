@@ -1,0 +1,9 @@
+node_modules/
+data.json
+audit.log
+backups/
+export-*.json
+links-*.txt
+names-*.txt
+semua-project-*.txt
+project-*.txt
